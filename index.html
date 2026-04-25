@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AT LIVE GLOBAL TIMELINE</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+color:white;
+overflow-x:hidden;
+background: linear-gradient(-45deg,#020617,#0a0f1f,#020617,#0f172a);
+background-size:400% 400%;
+animation:bgMove 20s ease infinite;
+}
+@keyframes bgMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+/* TITLE */
+#topText{
+text-align:center;
+padding:20px;
+font-size:clamp(24px,6vw,40px);
+font-weight:bold;
+color:#38bdf8;
+text-shadow:0 0 10px #38bdf8;
+animation:zoom 3s infinite alternate;
+}
+@keyframes zoom{
+from{transform:scale(1)}
+to{transform:scale(1.05)}
+}
+.globe{
+display:inline-block;
+animation:spin 6s linear infinite;
+}
+@keyframes spin{
+from{transform:rotate(0)}
+to{transform:rotate(360deg)}
+}
+
+/* BANNERS */
+.banner{
+margin:8px;
+padding:14px;
+border-radius:12px;
+background:rgba(255,255,255,0.06);
+overflow:hidden;
+white-space:nowrap;
+}
+.banner span{
+display:inline-block;
+padding-left:100%;
+animation:scroll 140s linear infinite;
+font-size:clamp(16px,4.5vw,22px);
+}
+.b1{color:#7dd3fc;}
+.b2{color:#f472b6;}
+.b3{color:#4ade80;}
+
+@keyframes scroll{
+0%{transform:translateX(0)}
+100%{transform:translateX(-100%)}
+}
+
+/* COUNTRY */
+#list{padding:10px;}
+.row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px;
+margin:6px 0;
+background:rgba(255,255,255,0.06);
+border-radius:10px;
+}
+.left{
+display:flex;
+gap:10px;
+align-items:center;
+font-size:clamp(14px,4vw,18px);
+}
+.row img{
+width:clamp(24px,6vw,34px);
+}
+.time{
+color:#38bdf8;
+font-size:clamp(14px,4vw,18px);
+}
+
+/* FLOAT TEXT */
+.float{
+position:fixed;
+font-size:clamp(14px,3.5vw,18px);
+opacity:0;
+animation:float 6s linear;
+color:#38bdf8;
+}
+@keyframes float{
+0%{opacity:0;transform:translateY(0)}
+30%{opacity:1}
+100%{opacity:0;transform:translateY(-120px)}
+}
+</style>
+</head>
+
+<body>
+
+<div id="topText">
+AT LIVE GLOBAL TIMELINE ... 
+<span class="globe">🌍</span>
+</div>
+
+<!-- 🔥 BANNER 1 -->
+<div class="banner b1">
+<span>
+AT LIVE একটি আধুনিক এবং দ্রুত বর্ধনশীল লাইভ স্ট্রিমিং প্ল্যাটফর্ম যেখানে প্রতিদিন অসংখ্য লাইভ ইভেন্ট পরিচালিত হচ্ছে এবং হাজার হাজার ইউজার রিয়েল টাইমে যুক্ত হচ্ছে। এই অ্যাপের মাধ্যমে ভিডিও লাইভ, অডিও লাইভ এবং ইন্টারঅ্যাকটিভ লাইভ সেশন খুব সহজে উপভোগ করা যায়। ইউজাররা লাইভে অংশগ্রহণ করতে পারে, নিজেদের ট্যালেন্ট শেয়ার করতে পারে এবং বিশ্বের বিভিন্ন প্রান্তের মানুষের সাথে সরাসরি কানেক্ট হতে পারে। AT LIVE এমনভাবে ডিজাইন করা হয়েছে যাতে নতুন ইউজাররাও খুব দ্রুত এটি বুঝে ব্যবহার করতে পারে এবং একটি স্মুথ লাইভ এক্সপেরিয়েন্স পায়। এখানে লাইভ স্ট্রিমিংয়ের কোয়ালিটি অত্যন্ত ভালো এবং নেটওয়ার্ক পারফরম্যান্সও স্টেবল।
+</span>
+</div>
+
+<!-- 🔥 BANNER 2 -->
+<div class="banner b2">
+<span>
+AT LIVE শুধু একটি লাইভ স্ট্রিমিং অ্যাপ নয়, এটি একটি পূর্ণাঙ্গ ডিজিটাল কমিউনিটি যেখানে মানুষ আড্ডা দেয়, কথা বলে এবং লাইভের মাধ্যমে নিজেদের এক্সপ্রেস করে। এখানে প্রতিদিন নতুন নতুন ইউজার যুক্ত হচ্ছে এবং একটি শক্তিশালী গ্লোবাল কমিউনিটি তৈরি হচ্ছে। ইউজাররা লাইভে এসে নিজেদের ট্যালেন্ট দেখাতে পারে এবং একটি ফ্রেন্ডলি পরিবেশে সময় কাটাতে পারে। সহজ ইন্টারফেস এবং দ্রুত সিস্টেম এটিকে অন্য প্ল্যাটফর্ম থেকে আলাদা করেছে।
+</span>
+</div>
+
+<!-- 🔥 BANNER 3 -->
+<div class="banner b3">
+<span>
+AT LIVE বর্তমানে একটি দ্রুত জনপ্রিয় হয়ে ওঠা লাইভ স্ট্রিমিং প্ল্যাটফর্ম যেখানে অল্প সময়ের মধ্যেই হাজার হাজার ইউজার যুক্ত হয়েছে। এই প্ল্যাটফর্মে কাজ করে অনেকেই নিয়মিত ইনকাম করছে এবং সময়মতো পেমেন্ট পাচ্ছে। লাইভ স্ট্রিমিং, আড্ডা, এন্টারটেইনমেন্ট সব একসাথে পাওয়া যায়। ভবিষ্যতে এটি একটি বড় আন্তর্জাতিক নেটওয়ার্কে পরিণত হবে।
+</span>
+</div>
+
+<!-- 🌍 COUNTRY LIST -->
+<div id="list"></div>
+
+<script>
+
+const countries=[
+{n:"Bangladesh",f:"https://flagcdn.com/w80/bd.png",t:"Asia/Dhaka"},
+{n:"India",f:"https://flagcdn.com/w80/in.png",t:"Asia/Kolkata"},
+{n:"Pakistan",f:"https://flagcdn.com/w80/pk.png",t:"Asia/Karachi"},
+{n:"Nepal",f:"https://flagcdn.com/w80/np.png",t:"Asia/Kathmandu"},
+{n:"Sri Lanka",f:"https://flagcdn.com/w80/lk.png",t:"Asia/Colombo"},
+{n:"China",f:"https://flagcdn.com/w80/cn.png",t:"Asia/Shanghai"},
+{n:"Japan",f:"https://flagcdn.com/w80/jp.png",t:"Asia/Tokyo"},
+{n:"South Korea",f:"https://flagcdn.com/w80/kr.png",t:"Asia/Seoul"},
+{n:"USA",f:"https://flagcdn.com/w80/us.png",t:"America/New_York"},
+{n:"UK",f:"https://flagcdn.com/w80/gb.png",t:"Europe/London"},
+{n:"Canada",f:"https://flagcdn.com/w80/ca.png",t:"America/Toronto"},
+{n:"Australia",f:"https://flagcdn.com/w80/au.png",t:"Australia/Sydney"},
+{n:"UAE",f:"https://flagcdn.com/w80/ae.png",t:"Asia/Dubai"},
+{n:"Qatar",f:"https://flagcdn.com/w80/qa.png",t:"Asia/Qatar"},
+{n:"Saudi Arabia",f:"https://flagcdn.com/w80/sa.png",t:"Asia/Riyadh"},
+{n:"Malaysia",f:"https://flagcdn.com/w80/my.png",t:"Asia/Kuala_Lumpur"},
+{n:"Indonesia",f:"https://flagcdn.com/w80/id.png",t:"Asia/Jakarta"},
+{n:"Turkey",f:"https://flagcdn.com/w80/tr.png",t:"Europe/Istanbul"},
+{n:"Germany",f:"https://flagcdn.com/w80/de.png",t:"Europe/Berlin"},
+{n:"France",f:"https://flagcdn.com/w80/fr.png",t:"Europe/Paris"},
+{n:"Italy",f:"https://flagcdn.com/w80/it.png",t:"Europe/Rome"},
+{n:"Spain",f:"https://flagcdn.com/w80/es.png",t:"Europe/Madrid"},
+{n:"Brazil",f:"https://flagcdn.com/w80/br.png",t:"America/Sao_Paulo"},
+{n:"Mexico",f:"https://flagcdn.com/w80/mx.png",t:"America/Mexico_City"},
+{n:"Russia",f:"https://flagcdn.com/w80/ru.png",t:"Europe/Moscow"},
+{n:"South Africa",f:"https://flagcdn.com/w80/za.png",t:"Africa/Johannesburg"},
+{n:"Thailand",f:"https://flagcdn.com/w80/th.png",t:"Asia/Bangkok"},
+{n:"Vietnam",f:"https://flagcdn.com/w80/vn.png",t:"Asia/Ho_Chi_Minh"},
+{n:"Philippines",f:"https://flagcdn.com/w80/ph.png",t:"Asia/Manila"},
+{n:"Egypt",f:"https://flagcdn.com/w80/eg.png",t:"Africa/Cairo"}
+];
+
+function render(){
+let box=document.getElementById("list");
+box.innerHTML="";
+countries.forEach(c=>{
+let time=new Date().toLocaleTimeString("en-US",{timeZone:c.t});
+box.innerHTML+=`
+<div class="row">
+<div class="left">
+<img src="${c.f}"> ${c.n}
+</div>
+<div class="time">${time}</div>
+</div>
+`;
+});
+}
+setInterval(render,1000);
+render();
+
+/* FLOAT TEXT */
+setInterval(()=>{
+let f=document.createElement("div");
+f.className="float";
+let txt=["WELCOME TO AT LIVE","LIVE STREAM","GLOBAL SYSTEM"];
+f.innerText=txt[Math.floor(Math.random()*txt.length)];
+f.style.left=Math.random()*90+"%";
+f.style.top=Math.random()*90+"%";
+document.body.appendChild(f);
+setTimeout(()=>f.remove(),6000);
+},1500);
+
+</script>
+
+</body>
+</html>
